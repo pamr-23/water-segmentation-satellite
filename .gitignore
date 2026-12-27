@@ -1,0 +1,13 @@
+# Imagery and derived rasters stay out of Git; record scene IDs instead.
+data/raw/
+data/interim/
+*.tif
+*.tiff
+*.jp2
+*.img
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
