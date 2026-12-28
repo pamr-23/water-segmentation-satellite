@@ -1,0 +1,87 @@
+{
+  "aoi": "Laguna de Tota, Boyacá, Colombia",
+  "aoi_bbox_wgs84": [
+    -72.992,
+    5.485,
+    -72.835,
+    5.595
+  ],
+  "scene_id": "S2B_18NYM_20261225_1_L2A",
+  "datetime_utc": "2026-12-25T15:21:30.814000Z",
+  "platform": "sentinel-2b",
+  "tile": "MGRS-18NYM",
+  "tile_cloud_cover_percent": 18.838374,
+  "processing_baseline": "05.13",
+  "earthsearch_boa_offset_applied": true,
+  "reflectance_formula": "DN * 0.0001 (BOA offset already applied by Earth Search)",
+  "crs": "EPSG:32618",
+  "bounds_projected_m": [
+    722420,
+    606640,
+    739880,
+    618880
+  ],
+  "shape_hw": [
+    1224,
+    1746
+  ],
+  "pixel_size_m": 10,
+  "n_pixels": 2137104,
+  "valid_pixels": 1851876,
+  "valid_percent": 86.65352739033759,
+  "invalid_percent": 13.346472609662422,
+  "water_pixels_mndwi_gt_0": 537071,
+  "water_area_km2_valid_pixels_only": 53.707100000000004,
+  "aoi_area_km2": 213.71040000000002,
+  "scl_water_pixels_class_6": 539216,
+  "scl_water_area_km2": 53.921600000000005,
+  "mndwi_valid_min": -0.9950124025344849,
+  "mndwi_valid_median": -0.5131436586380005,
+  "mndwi_valid_max": 0.9876543283462524,
+  "scl_class_percent": {
+    "2": 1.8546593895290076,
+    "3": 3.140324476487808,
+    "4": 41.59179899527585,
+    "5": 16.997207435857124,
+    "6": 25.231153935419147,
+    "7": 0.9787076342564517,
+    "8": 5.86401036168572,
+    "9": 4.342137771488893
+  },
+  "windows": {
+    "B03": [
+      2246,
+      8114,
+      1746,
+      1224
+    ],
+    "B11_native": [
+      1123,
+      4057,
+      873,
+      612
+    ],
+    "SCL_native": [
+      1123,
+      4057,
+      873,
+      612
+    ]
+  },
+  "assets": {
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/N/YM/2026/12/S2B_18NYM_20261225_1_L2A/B03.tif",
+    "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/N/YM/2026/12/S2B_18NYM_20261225_1_L2A/B11.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/18/N/YM/2026/12/S2B_18NYM_20261225_1_L2A/SCL.tif"
+  },
+  "synthetic_5x5_test": {
+    "shape": [
+      5,
+      5
+    ],
+    "dtype": "float64",
+    "water_pixels_gt_0": 5,
+    "max_abs_error_vs_exact_fractions": 0.0
+  },
+  "method": "B11 bilinear resampled 20 m -> 10 m; SCL nearest-neighbour 20 m -> 10 m; invalid SCL 0,1,3,8,9,10,11; MNDWI=(B03-B11)/(B03+B11); water if MNDWI>0 on valid pixels.",
+  "limitations": "B11 resampling does not create true 10 m detail. Area counts only valid pixels; cloud/shadow pixels are unobserved, not non-water. No independent validation yet."
+}
